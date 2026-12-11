@@ -147,7 +147,7 @@ function App() {
       <footer id="contact">
         <Logo />
         <p>Moving your world forward.</p>
-        <a className="footer-contact" href="mailto:hello@fastlinkexpress.com">hello@fastlinkexpress.com</a>
+        <a className="footer-contact" href="mailto:Fastlinkdeliveryy@outlook.com">Fastlinkdeliveryy@outlook.com</a>
       </footer>
     </main>
   )

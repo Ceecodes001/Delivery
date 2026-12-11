@@ -185,7 +185,7 @@ export default function LandingApp() {
       </section>
 
       <section className="stats" id="company"><div><strong>120+</strong><span>Countries served</span></div><div><strong>98%</strong><span>On-time delivery</span></div><div><strong>24/7</strong><span>Customer support</span></div><div><strong>15k</strong><span>Shipments monthly</span></div></section>
-      <footer id="contact"><Logo /><p>Moving your world forward.</p><a className="footer-contact" href="mailto:hello@fastlinkexpress.com">hello@fastlinkexpress.com</a></footer>
+      <footer id="contact"><Logo /><p>Moving your world forward.</p><a className="footer-contact" href="mailto:Fastlinkdeliveryy@outlook.com">Fastlinkdeliveryy@outlook.com</a></footer>
     </main>
   )
 }
